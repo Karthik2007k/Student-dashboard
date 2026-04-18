@@ -1,0 +1,15 @@
+import { useParams, useNavigate } from "react-router-dom";
+
+export default function StudentDetails() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+
+  return (
+    <div>
+      <h2>📄 Student Details</h2>
+      <p>Student ID: {id}</p>
+
+      <button onClick={() => navigate(-1)}>⬅ Back</button>
+    </div>
+  );
+}
